@@ -2,6 +2,6 @@
 
 int main() {
     printf("Hello GitHub!\n");
-    printf("I am learning version control.\n");
+    printf("Hi, I am learning version control.\n");
     return 0;
 }
